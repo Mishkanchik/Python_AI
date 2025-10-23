@@ -1,0 +1,18 @@
+names:
+- fish
+- jellyfish
+- penguin
+- puffin
+- shark
+- starfish
+- stingray
+nc: 7
+roboflow:
+  license: CC BY 4.0
+  project: aquarium-qlnqy
+  url: https://universe.roboflow.com/roboflow-100/aquarium-qlnqy/dataset/2
+  version: 2
+  workspace: roboflow-100
+test: ../test/images
+train: ../train/images
+val: ../valid/images
